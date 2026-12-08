@@ -5,3 +5,6 @@ const LINE =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE + "\n");
+
+// Logged at midnight. The tool remembers what the team never hears.
+
